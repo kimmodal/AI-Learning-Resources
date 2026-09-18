@@ -81,8 +81,6 @@
 > under construction
 
 ## 심화: Modern LM Systems
-- Sebastian Raschka. *[Machine Learning FAQs](https://sebastianraschka.com/faq/index.html)*
-  > 질문 목록이 좋고, 배울 것이 많습니다
 - 스탠포드. *[CS336: Language Modeling from Scratch](https://cs336.stanford.edu)*. Spring 2026.
   > 확률, 선형대수, 머신러닝(LLM 포함) 지식을 전제로 합니다. 현재 AI 분야의 흐름을 빠르게 따라잡기에 가장 좋은 강의입니다. 과제가 이 강의의 핵심이지만 시간이 많이 듭니다. 자료만 훑어보셔도 여전히 충분히 가치 있습니다
 - Alisa Liu. [Alisa's Book of LLMs](https://alisawuffles.notion.site/alisa-s-book-of-llms). Jun 2026.
