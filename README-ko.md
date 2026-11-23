@@ -2,7 +2,7 @@
 [원본](https://github.com/kimmodal/AI-Learning-Resources/) 
 (한글 번역은 GPT 5.5가 메인으로 하고, 제가 좀 다듬었습니다. / 한국어 버전은 업데이트가 느립니다.)
 
-마지막 업데이트: 2026년 8월 20일
+마지막 업데이트: 2026년 11월 23일
 
 제가 유용하다고 느낀 AI 관련 자료를, 추천 읽기 순서에 따라 정리했습니다
 
@@ -42,11 +42,8 @@
   > 알라마르의 [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/) (2017)를 바탕으로 하지만, 더 좋고 훨씬 더 포괄적입니다. 
 
 #### 더 읽어보고 싶을때: More on Transformers
-- 0xkato. [How LLMs Actually Work](https://www.0xkato.xyz/how-llms-actually-work/). June 2026.
-  > 트랜스포머에 대해 조금 더 다룹니다: Residual Connection, Layer Norm 등
 - Lucas Bayer. [Transformer Tutorial](lucasb.eyer.be/transformer). Sep 2022.
-  > 수학이 조금 포함되어 있으며, 아주 기본적인 확률과 선형대수의 지식을 전제로 합니다
-- Devi's blog. [Beyond the Curve: A Holistic Guide to Activation Functions (From Sigmoid to SwiGLU)](https://ai.plainenglish.io/beyond-the-curve-a-holistic-guide-to-activation-functions-from-sigmoid-to-swiglu-3e96faaa7a84). Jan 2026.
+  > 수학이 조금 포함되어 있으며, 아주 기본적인 확률과 선형대수의 지식을 전제로 합니다. 트랜스포머에 대해 조금 더 다룹니다: Residual Connection, Layer Norm 등
 
 ### LLMs
 - Jay Alammar & Maarten Grootendorst. Ch 9: Multimodal Large Language Models, in *Hands-on Large Language Models*. O'Reilly. Sep 2024.
