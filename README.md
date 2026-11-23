@@ -38,11 +38,8 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
   > based on Alammar's [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/) (2017), but better and more comprehensive. 
 
 #### Optional: More on Transformers
-- 0xkato. [How LLMs Actually Work](https://www.0xkato.xyz/how-llms-actually-work/). June 2026.
-  > a bit more on transformers, including residual connections and layer norm
 - Lucas Bayer. [Transformer Tutorial](lucasb.eyer.be/transformer). Sep 2022.
-  > includes a tiny bit of math; assumes basic knowledge of probability and linear algebra
-- Devi's blog. [Beyond the Curve: A Holistic Guide to Activation Functions (From Sigmoid to SwiGLU)](https://ai.plainenglish.io/beyond-the-curve-a-holistic-guide-to-activation-functions-from-sigmoid-to-swiglu-3e96faaa7a84). Jan 2026.
+  > includes a tiny bit of math; assumes basic knowledge of probability and linear algebra. a bit more on transformers, including residual connections and layer norm
 
 ### LLMs
 - Jay Alammar & Maarten Grootendorst. Ch 9: Multimodal Large Language Models, in *Hands-on Large Language Models*. O'Reilly. Sep 2024.
