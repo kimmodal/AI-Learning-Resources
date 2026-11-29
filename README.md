@@ -22,7 +22,7 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
 7. [AI "Safety"](#ai-safety)
    - [Overview](#overview)
    - ["Alignment"](#alignment)
-8. [AI Writing Smells](#ai-writing-smells)
+8. [AI Writing Smells](#ai-writing-smells--slops)
 
 
 ## AI Engineering Overview
