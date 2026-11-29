@@ -52,6 +52,7 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
        > also a good intro to diffusion
      - [A Visual Guide to Mamba and State Space Models](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-mamba-and-state). Feb 2024.
 - Armin Ronacher. [What is Reasoning](https://lucumr.pocoo.org/2026/8/19/what-is-reasoning/). Aug 2026.
+- Sebastian Raschka. [LLM Architecture Gallery Changelog](https://sebastianraschka.com/llm-architecture-gallery/changelog/). 
 
 ## Training
 ### How to Train LMs
@@ -59,6 +60,7 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
   > we need much more transparency across every part of AI systems: data, pre-training, post-training, safeguards, deployment, monitoring, versioning, and everything between 
 - Yann Dubois. [Introduction to Training LLMs](https://agenticai-learning.org/slides/lecture1.pdf). *CS294/194-196: Agentic AI*. UC Berkeley. Fall 2025.
   > might be a bit difficult if you are new to training llms. but it's a good overview of the entire process
+- Lewis Tunstall. [Secrets to Training the World-Class LLMs](https://indico.cern.ch/event/1696055/). CERN STEAM Academy Seminar. Aug 2026.
 - Nathan Lambert. [The ML Foundations of LLM Post-Training](https://rlhfbook.com/course#prerequisites). Jun 2026.
   - Kylo Lo, Akshita Bagia, & Nathan Lambert. [Language Modeling](https://natolambert.com/slides). NeurIPS. Dec 2024.
 
