@@ -85,17 +85,18 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
   >> … Where \[other frontier models] fell short was at the point of stitching the pieces together. A model would identify an interesting bug, write a thoughtful description of why it mattered, and then stop, leaving the actual chain unfinished and the question of exploitability open. What changed with Mythos Preview is that a model can now take those low-severity bugs (which would traditionally sit invisible in a backlog) and chain them into a single, more severe exploit." 
 
 #### Optional: Mechanics of an Agent
-- 강대명(charsyam). [Python으로 만들어보는 로컬 LLM 비서](https://github.com/charsyam/pycon2026-tutorial-ai-agents). PyCon Korea 2026. 
+- 강대명(charsyam). [Python으로 만들어보는 로컬 LLM 비서](https://github.com/charsyam/pycon2026-tutorial-ai-agents). PyCon Korea 2026. Aug 2026.
 - 자손킴(jasonkim). [Claude API의 Request Body 분석](https://hackers.pub/@jasonkim/2025/claude-api-request-body). Dec 2025.
   - [Claude Code의 거의 모든 것은 Tool Use입니다. MCP도 subagent도 skills 역시요](https://hackers.pub/@jasonkim/2025/agent-tool-use). Dec 2025.
   - [Subagent는 Tool Use입니다](https://hackers.pub/@jasonkim/2025/subagent-is-tool-use). Dec 2025.
   - [MCP도 Tool Use를 사용합니다](https://hackers.pub/@jasonkim/2025/mcp-is-tool-use). Dec 2025.
 
 ### Agentic Engineering
-- Earendil. [What is a Harness?](https://earendil.com/posts/what-is-a-harness/). Aug 2026.
+- Earendil. [What is a Harness?](https://earendil.com/posts/what-is-a-harness/). *Earendil Blog*. Aug 2026.
 - Mario Zechner. [Prompts Are Code, .json/.md Files Are State](https://mariozechner.at/posts/2025-06-02-prompts-are-code/). Jun 2025.
   - [What I learned building an opinionated and minimal coding agent](https://mariozechner.at/posts/2025-11-30-pi-coding-agent/). Nov 2025. 
 - Nader Dabit. [You Could've Invented OpenClaw](https://gist.github.com/dabit3/bc60d3bea0b02927995cd9bf53c3db32). Feb 2026.
+- Ashka Stephen. [How to build agents with filesystems and bash](https://vercel.com/blog/how-to-build-agents-with-filesystems-and-bash). *Vercel Blog*. Jan 2026.
 
 ### Agent Security
 - Simon Willison. [The Lethal Trifecta for AI Agents: Private data, Untrusted Content, and External Communication](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/). Jun 2025.
@@ -119,13 +120,12 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
   > a thorough introduction to containers, gVisor, microVMs, and WASM/isolates<br>
   > "containers are not a sufficient security boundary for hostile code. ... they still share the host kernel."
 
-
 ## AI "Safety"
 ### Overview
 - Ben Recht. [The Banal Evil of AI Safety](https://www.argmin.net/p/the-banal-evil-of-ai-safety). Aug 2025.
   > every AI "safety" researcher should read this
 - Armin Ronacher. [Clanker: A Word for the Machine](https://lucumr.pocoo.org/2026/5/26/clankers/). May 2026.
-- Alex Stamos. [AI Safety Part 1](https://cs152.stanford.edu/slides/L03_ai_safety_1.pdf). *CS152: Trust and Safety*. Stanford University. Spring 2026.
+- Alex Stamos. [AI Safety Part 1](https://cs152.stanford.edu/slides/L03_ai_safety_1.pdf). *CS152: Trust and Safety*. Stanford. Spring 2026.
   > a good overview of the field, covering everything from the differences between AI safety, alignment, security, risk, and fairness to how companies actually build ai products. i should add that i disagree with the arguments being made against open models.
 - Peter Slattery et al. [Taxonomy of AI Risks](DomainTaxonomyofAIRisks.md). Adapted from [The AI risk repository: A meta-review, database, and taxonomy of risks from artificial intelligence](https://airisk.mit.edu/risks). Mar 2026.
   > a good framework/taxonomy. i should add that i disagree with the decision to include "ai welfare and rights" 
