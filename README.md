@@ -20,9 +20,10 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
    - [Agentic Engineering](#agentic-engineering)
    - [Agent Security](#agent-security)
 7. [AI "Safety"](#ai-safety)
+   - [My Position](#position)
    - [Overview](#overview)
    - ["Alignment"](#alignment)
-8. [AI Writing Smells](#ai-writing-smells--slops)
+9. [AI Writing Smells](#ai-writing-smells--slops)
 
 
 ## AI Engineering Overview
@@ -121,10 +122,11 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
   > "containers are not a sufficient security boundary for hostile code. ... they still share the host kernel."
 
 ## AI "Safety"
-### Overview
+### My Position
 - Ben Recht. [The Banal Evil of AI Safety](https://www.argmin.net/p/the-banal-evil-of-ai-safety). Aug 2025.
-  > every AI "safety" researcher should read this
 - Armin Ronacher. [Clanker: A Word for the Machine](https://lucumr.pocoo.org/2026/5/26/clankers/). May 2026.
+
+### Overview
 - Alex Stamos. [AI Safety Part 1](https://cs152.stanford.edu/slides/L03_ai_safety_1.pdf). *CS152: Trust and Safety*. Stanford. Spring 2026.
   > a good overview of the field, covering everything from the differences between AI safety, alignment, security, risk, and fairness to how companies actually build ai products. i should add that i disagree with the arguments being made against open models.
 - Peter Slattery et al. [Taxonomy of AI Risks](DomainTaxonomyofAIRisks.md). Adapted from [The AI risk repository: A meta-review, database, and taxonomy of risks from artificial intelligence](https://airisk.mit.edu/risks). Mar 2026.
