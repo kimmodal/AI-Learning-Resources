@@ -1,6 +1,5 @@
 # AI Learning Resources
-[한국어](README-ko.md)
-Last Updated: Nov 29, 2026
+[한국어](README-ko.md) / Last Updated: Nov 29, 2026
 
 A curated list of AI learning resources I’ve found useful, roughly in the order I’d recommend reading them.
 
