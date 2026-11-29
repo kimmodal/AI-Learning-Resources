@@ -78,9 +78,9 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
   > shows the "magic" of agents
 - Grant Bourzikas. [Project Glasswing: What Mythos Showed Us](https://blog.cloudflare.com/cyber-frontier-models/). *The Cloudflare Blog*. May 2026.
   > putting this here instead of under [Agent Security](#agent-security) on purpose <br>
-  > **Exploit chain construction** - A real attack rarely uses one bug. It chains several small attack primitives together into a working exploit. ... Mythos Preview can take several of these primitives and reason about how to combine them into a working proof. … <br>
-  > **Proof generation** - Finding a bug and proving it's exploitable are two different things, and Mythos Preview can do both. It writes code that would trigger the suspected bug, compiles that code in a scratch environment, and runs it. If the program does what the model expected, that's the proof. If it doesn't, the model reads the failure, adjusts its hypothesis, and tries again. The loop matters as much as the bugs it finds, because a suspected flaw without a working proof is speculation, and Mythos Preview closes that gap on its own. <br>
-  > … Where other frontier models fell short was at the point of stitching the pieces together. A model would identify an interesting bug, write a thoughtful description of why it mattered, and then stop, leaving the actual chain unfinished and the question of exploitability open. What changed with Mythos Preview is that a model can now take those low-severity bugs (which would traditionally sit invisible in a backlog) and chain them into a single, more severe exploit. 
+  > "- **Exploit chain construction** - A real attack rarely uses one bug. It chains several small attack primitives together into a working exploit. ... Mythos Preview can take several of these primitives and reason about how to combine them into a working proof. … <br>
+  > - **Proof generation** - Finding a bug and proving it's exploitable are two different things, and Mythos Preview can do both. It writes code that would trigger the suspected bug, compiles that code in a scratch environment, and runs it. If the program does what the model expected, that's the proof. If it doesn't, the model reads the failure, adjusts its hypothesis, and tries again. The loop matters as much as the bugs it finds, because a suspected flaw without a working proof is speculation, and Mythos Preview closes that gap on its own. <br>
+  > … Where other frontier models fell short was at the point of stitching the pieces together. A model would identify an interesting bug, write a thoughtful description of why it mattered, and then stop, leaving the actual chain unfinished and the question of exploitability open. What changed with Mythos Preview is that a model can now take those low-severity bugs (which would traditionally sit invisible in a backlog) and chain them into a single, more severe exploit." 
 
 #### Optional: Mechanics of an Agent
 - 강대명(charsyam). [Python으로 만들어보는 로컬 LLM 비서](https://github.com/charsyam/pycon2026-tutorial-ai-agents). PyCon Korea 2026. 
@@ -106,7 +106,7 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
 - Rich Harang. [Practical Security Guidance for Sandboxing Agentic Workflows and Managing Execution Risk](https://developer.nvidia.com/blog/practical-security-guidance-for-sandboxing-agentic-workflows-and-managing-execution-risk/). *NVIDIA Technical Blog*. Jan 2026.
   > should also be required reading for anyone implementing ai agents in real systems
    - David Dworken & Oliver Weller-Davie. [Beyond permission prompts: making Claude Code more secure and autonomous](https://www.anthropic.com/engineering/claude-code-sandboxing). *Engineering at Anthropic*. Oct 2025.
-     > "It is worth noting that **effective sandboxing requires both filesystem and network isolation**. Without network isolation, a compromised agent could exfiltrate sensitive files like SSH keys; without filesystem isolation, a compromised agent could easily escape the sandbox and gain network
+     > "It is worth noting that **effective sandboxing requires both filesystem and network isolation**. Without network isolation, a compromised agent could exfiltrate sensitive files like SSH keys; without filesystem isolation, a compromised agent could easily escape the sandbox and gain network"
    - NVIDIA. [Sandboxing Agents with AI Workbench](https://docs.nvidia.com/ai-workbench/user-guide/latest/concepts/sandboxing-concept.html). *NVIDIA AI Workbench User Guide*
      > "What Sandboxing Does Not Cover
      > - Process sandboxes in containers do not isolate environment variables.
@@ -115,7 +115,7 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
      >   MDC rules, skills, and CLAUDE.md files inform the agent about constraints and conventions, but **the agent can ignore them.**"
 - Luis Cardoso. [A Field Guide to Sandboxes for AI](https://www.luiscardoso.dev/blog/sandboxes-for-ai). Jan 2026.
   > a thorough introduction to containers, gVisor, microVMs, and WASM/isolates<br>
-  > > "containers are not a sufficient security boundary for hostile code. ... they still share the host kernel."
+  > "containers are not a sufficient security boundary for hostile code. ... they still share the host kernel."
 
 
 ## AI "Safety"
