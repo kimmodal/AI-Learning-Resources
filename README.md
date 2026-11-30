@@ -17,6 +17,7 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
 5. [Inference Optimization](#inference-optimization)
 6. [Agents](#agents)
    - [What Is an Agent?](#what-is-an-agent)
+   - [Mechnics of an Agent](#mechanics-of-an-agent)
    - [Agentic Engineering](#agentic-engineering)
    - [Agent Security](#agent-security)
 7. [AI "Safety"](#ai-safety)
@@ -62,11 +63,11 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
 - Yann Dubois. [Introduction to Training LLMs](https://agenticai-learning.org/slides/lecture1.pdf). *CS294/194-196: Agentic AI*. UC Berkeley. Fall 2025.
   > might be a bit difficult if you are new to training llms. but it's a good overview of the entire process
 - Lewis Tunstall. [Secrets to Training the World-Class LLMs](https://indico.cern.ch/event/1696055/). CERN STEAM Academy Seminar. Aug 2026.
-- Nathan Lambert. [The ML Foundations of LLM Post-Training](https://rlhfbook.com/teach/course/lec0-prereq-review/#1). *RLHF Book*. 2026.
+- Nathan Lambert. [The ML Foundations of LLM Post-Training](https://rlhfbook.com/teach/course/lec0-prereq-review/#1). [*RLHF Book*]([url](https://rlhfbook.com/course). 2026.
   - Kylo Lo, Akshita Bagia, & Nathan Lambert. [Language Modeling](https://natolambert.com/slides). NeurIPS Tutorials. Dec 2024.
 
 ### Post-training
-- Nathan Lambert. [Lecture 1: Overview (Foundations of RLHF and Post-Training)](https://rlhfbook.com/teach/course/lec1-chap1-3/#1). *RLHF Book*. 2026.
+- Nathan Lambert. [Lecture 1: Overview (Foundations of RLHF and Post-Training)](https://rlhfbook.com/teach/course/lec1-chap1-3/#1). [*RLHF Book*](https://rlhfbook.com/course). 2026.
   - [Frontier Post-Training Recipe Survey](https://rlhfbook.com/teach/course/conversation-01). Jun 2026.
   - [Pushing Frontiers in Open Language Model Post-Training](https://natolambert.com/slides/2026/cornell-post-training/talk#1). Nov 2026.
 - Kawin Ethayarajh. [Post-Training LLMs](https://kawine.github.io/assets/aiesi_post-training_public.pdf). AI and Economics Summer Institute. Aug 2026.
@@ -85,7 +86,7 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
   >> - **Proof generation** - Finding a bug and proving it's exploitable are two different things, and Mythos Preview can do both. It writes code that would trigger the suspected bug, compiles that code in a scratch environment, and runs it. If the program does what the model expected, that's the proof. If it doesn't, the model reads the failure, adjusts its hypothesis, and tries again. The loop matters as much as the bugs it finds, because a suspected flaw without a working proof is speculation, and Mythos Preview closes that gap on its own.<br><br>
   >> … Where \[other frontier models] fell short was at the point of stitching the pieces together. A model would identify an interesting bug, write a thoughtful description of why it mattered, and then stop, leaving the actual chain unfinished and the question of exploitability open. What changed with Mythos Preview is that a model can now take those low-severity bugs (which would traditionally sit invisible in a backlog) and chain them into a single, more severe exploit." 
 
-#### Optional: Mechanics of an Agent
+### Mechanics of an Agent
 - 강대명(charsyam). [Python으로 만들어보는 로컬 LLM 비서](https://github.com/charsyam/pycon2026-tutorial-ai-agents). PyCon Korea 2026. Aug 2026.
 - 자손킴(jasonkim). [Claude API의 Request Body 분석](https://hackers.pub/@jasonkim/2025/claude-api-request-body). Dec 2025.
   - [Claude Code의 거의 모든 것은 Tool Use입니다. MCP도 subagent도 skills 역시요](https://hackers.pub/@jasonkim/2025/agent-tool-use). Dec 2025.
