@@ -59,20 +59,20 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
 ### How to Train LMs
 - Kyongchun Cho. [You Want to Train Language Models Yourself from Scratch](https://drive.google.com/file/d/1ZOk79Q5PWi9u3erpufiejy5HdHd_ybYT/view). CHIL 2024.
   > we need much more transparency across every part of AI systems: data, pre-training, post-training, safeguards, deployment, monitoring, versioning, and everything between 
-- Yann Dubois. [Introduction to Training LLMs](https://agenticai-learning.org/slides/lecture1.pdf). *CS294/194-196: Agentic AI*. UC Berkeley. Fall 2025.
+- Yann Dubois. [Introduction to Training LLMs](https://agenticai-learning.org/slides/lecture1.pdf), *CS294/194-196: Agentic AI*. UC Berkeley. Fall 2025.
   > might be a bit difficult if you are new to training llms. but it's a good overview of the entire process
 - Lewis Tunstall. [Secrets to Training the World-Class LLMs](https://indico.cern.ch/event/1696055/). CERN STEAM Academy Seminar. Aug 2026.
 - Nathan Lambert. [The ML Foundations of LLM Post-Training](https://rlhfbook.com/teach/course/lec0-prereq-review/#1), [*RLHF Book*](https://rlhfbook.com/course) (more like a Post-Training Book!). 2026.
   - Kylo Lo, Akshita Bagia, & Nathan Lambert. [Language Modeling](https://natolambert.com/slides). NeurIPS Tutorials. Dec 2024.
 
 ### Post-training
-- Nathan Lambert. [Foundations of RLHF and Post-Training](https://rlhfbook.com/teach/course/lec1-chap1-3/#1). [*RLHF Book*](https://rlhfbook.com/course) (more like a Post-Training Book!). 2026.
+- Nathan Lambert. [Foundations of RLHF and Post-Training](https://rlhfbook.com/teach/course/lec1-chap1-3/#1), [*RLHF Book*](https://rlhfbook.com/course) (more like a Post-Training Book!). 2026.
   - [Frontier Post-Training Recipe Survey](https://rlhfbook.com/teach/course/conversation-01). Jun 2026.
   - [Pushing Frontiers in Open Language Model Post-Training](https://natolambert.com/slides/2026/cornell-post-training/talk#1). Nov 2026.
 - Kawin Ethayarajh. [Post-Training LLMs](https://kawine.github.io/assets/aiesi_post-training_public.pdf). AI and Economics Summer Institute. Aug 2026.
 
 ## Inference Optimization
-- Modular. [Inference Optimization](https://handbook.modular.com/inference-optimization/). *[Modular LLM Inference Handbook](https://handbook.modular.com/))*.
+- Modular. [Inference Optimization](https://handbook.modular.com/inference-optimization/), *[Modular LLM Inference Handbook](https://handbook.modular.com/))*.
 
 ## Agents
 ### What Is an Agent?
@@ -103,7 +103,7 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
 ### Agent Security
 - Simon Willison. [The Lethal Trifecta for AI Agents: Private data, Untrusted Content, and External Communication](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/). Jun 2025.
 - ACSC, CISA, NSA, Cyber Center, NCSC NZ, & NCSC UK. *[Careful Adoption of Agentic AI Services](https://www.cyber.gov.au/business-government/secure-design/artificial-intelligence/careful-adoption-of-agentic-ai-services)*. May 2026.
-- Marcus Williamson et al. [Types of Misalignment](misalignment.md). Adapted from [How We Monitor Internal Coding Agents for Misalignment](https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment/). *OpenAI Safety Blog*. May 2026.
+- Marcus Williamson et al. [Types of Misalignment](misalignment.md) from [How We Monitor Internal Coding Agents for Misalignment](https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment/). *OpenAI Safety Blog*. May 2026.
   > how agents can fail to work as intended
 
 #### Sandboxing Agents
@@ -126,9 +126,9 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
 - Armin Ronacher. [Clanker: A Word for the Machine](https://lucumr.pocoo.org/2026/5/26/clankers/). May 2026.
 
 ### Overview
-- Alex Stamos. [AI Safety Part 1](https://cs152.stanford.edu/slides/L03_ai_safety_1.pdf). *CS152: Trust and Safety*. Stanford. Spring 2026.
+- Alex Stamos. [AI Safety Part 1](https://cs152.stanford.edu/slides/L03_ai_safety_1.pdf), *CS152: Trust and Safety*. Stanford. Spring 2026.
   > a good overview of the field, covering everything from the differences between AI safety, alignment, security, risk, and fairness to how companies actually build ai products. i should add that i disagree with the arguments being made against open models.
-- Peter Slattery et al. [Taxonomy of AI Risks](DomainTaxonomyofAIRisks.md). Adapted from [The AI risk repository: A meta-review, database, and taxonomy of risks from artificial intelligence](https://airisk.mit.edu/risks). Mar 2026.
+- Peter Slattery et al. [Taxonomy of AI Risks](DomainTaxonomyofAIRisks.md) from [The AI risk repository: A meta-review, database, and taxonomy of risks from artificial intelligence](https://airisk.mit.edu/risks). Mar 2026.
   > a good framework/taxonomy. i should add that i disagree with the decision to include "ai welfare and rights" 
 - Yoshua Bengio et al. *[International AI Safety Report 2026](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026)*. Feb 2026.
 
