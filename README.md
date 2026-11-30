@@ -72,7 +72,7 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
 - Kawin Ethayarajh. [Post-Training LLMs](https://kawine.github.io/assets/aiesi_post-training_public.pdf). AI and Economics Summer Institute. Aug 2026.
 
 ## Inference Optimization
-- Modular. [Inference Optimization](https://handbook.modular.com/inference-optimization/), *[Modular LLM Inference Handbook](https://handbook.modular.com/))*.
+- Modular. [Inference Optimization](https://handbook.modular.com/inference-optimization/), *[LLM Inference Handbook](https://handbook.modular.com/)*.
 
 ## Agents
 ### What Is an Agent?
