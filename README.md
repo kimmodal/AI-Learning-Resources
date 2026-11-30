@@ -36,13 +36,13 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
 
 ## Architectures
 ### Transformers
-- Jay Alammar & Maarten Grootendorst. Ch 3: Inside Large Language Models, in *Hands-on Large Language Models*. O'Reilly. Sep 2024. 
+- Jay Alammar & Maarten Grootendorst. Ch 3: Inside Large Language Models, *Hands-on Large Language Models*. O'Reilly. Sep 2024. 
   > based on Alammar's famous [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/) (2017), but better and more comprehensive. 
 - Lucas Bayer. [Transformer Tutorial](lucasb.eyer.be/transformer). Sep 2022.
   > includes a tiny bit of math; assumes basic knowledge of probability and linear algebra. a bit more on transformers, including residual connections and layer norm
 
 ### More on LMs
-- Jay Alammar & Maarten Grootendorst. Ch 9: Multimodal Large Language Models, in *Hands-on Large Language Models*. O'Reilly. Sep 2024.
+- Jay Alammar & Maarten Grootendorst. Ch 9: Multimodal Large Language Models, *Hands-on Large Language Models*. O'Reilly. Sep 2024.
   - Maarten Grootendorst. [A Visual Guide to Mixture of Experts](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-mixture-of-experts). Oct 2024.
      - [A Visual Guide to Quantization](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-quantization). Jul 2024.
        - Sam Rose. [Quantization from the Ground Up](https://ngrok.com/blog/quantization). *ngrok blog*. Mar 2026.
@@ -62,11 +62,11 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
 - Yann Dubois. [Introduction to Training LLMs](https://agenticai-learning.org/slides/lecture1.pdf). *CS294/194-196: Agentic AI*. UC Berkeley. Fall 2025.
   > might be a bit difficult if you are new to training llms. but it's a good overview of the entire process
 - Lewis Tunstall. [Secrets to Training the World-Class LLMs](https://indico.cern.ch/event/1696055/). CERN STEAM Academy Seminar. Aug 2026.
-- Nathan Lambert. [The ML Foundations of LLM Post-Training](https://rlhfbook.com/teach/course/lec0-prereq-review/#1). [*RLHF Book*](https://rlhfbook.com/course)(More like a Post-Training Book!). 2026.
+- Nathan Lambert. [The ML Foundations of LLM Post-Training](https://rlhfbook.com/teach/course/lec0-prereq-review/#1), [*RLHF Book*](https://rlhfbook.com/course) (more like a Post-Training Book!). 2026.
   - Kylo Lo, Akshita Bagia, & Nathan Lambert. [Language Modeling](https://natolambert.com/slides). NeurIPS Tutorials. Dec 2024.
 
 ### Post-training
-- Nathan Lambert. [Foundations of RLHF and Post-Training](https://rlhfbook.com/teach/course/lec1-chap1-3/#1). [*RLHF Book*](https://rlhfbook.com/course). 2026.
+- Nathan Lambert. [Foundations of RLHF and Post-Training](https://rlhfbook.com/teach/course/lec1-chap1-3/#1). [*RLHF Book*](https://rlhfbook.com/course) (more like a Post-Training Book!). 2026.
   - [Frontier Post-Training Recipe Survey](https://rlhfbook.com/teach/course/conversation-01). Jun 2026.
   - [Pushing Frontiers in Open Language Model Post-Training](https://natolambert.com/slides/2026/cornell-post-training/talk#1). Nov 2026.
 - Kawin Ethayarajh. [Post-Training LLMs](https://kawine.github.io/assets/aiesi_post-training_public.pdf). AI and Economics Summer Institute. Aug 2026.
@@ -103,13 +103,11 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
 ### Agent Security
 - Simon Willison. [The Lethal Trifecta for AI Agents: Private data, Untrusted Content, and External Communication](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/). Jun 2025.
 - ACSC, CISA, NSA, Cyber Center, NCSC NZ, & NCSC UK. *[Careful Adoption of Agentic AI Services](https://www.cyber.gov.au/business-government/secure-design/artificial-intelligence/careful-adoption-of-agentic-ai-services)*. May 2026.
-  > should be required reading for anyone implementing ai agents in real systems
 - Marcus Williamson et al. [Types of Misalignment](misalignment.md). Adapted from [How We Monitor Internal Coding Agents for Misalignment](https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment/). *OpenAI Safety Blog*. May 2026.
   > how agents can fail to work as intended
 
 #### Sandboxing Agents
 - Rich Harang. [Practical Security Guidance for Sandboxing Agentic Workflows and Managing Execution Risk](https://developer.nvidia.com/blog/practical-security-guidance-for-sandboxing-agentic-workflows-and-managing-execution-risk/). *NVIDIA Technical Blog*. Jan 2026.
-  > should also be required reading for anyone implementing ai agents in real systems
    - David Dworken & Oliver Weller-Davie. [Beyond permission prompts: making Claude Code more secure and autonomous](https://www.anthropic.com/engineering/claude-code-sandboxing). *Engineering at Anthropic*. Oct 2025.
      > "It is worth noting that **effective sandboxing requires both filesystem and network isolation**. Without network isolation, a compromised agent could exfiltrate sensitive files like SSH keys; without filesystem isolation, a compromised agent could easily escape the sandbox and gain network"
    - NVIDIA. [Sandboxing Agents with AI Workbench](https://docs.nvidia.com/ai-workbench/user-guide/latest/concepts/sandboxing-concept.html). *NVIDIA AI Workbench User Guide*
@@ -123,7 +121,7 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
   > "containers are not a sufficient security boundary for hostile code. ... they still share the host kernel."
 
 ## AI "Safety"
-### My Position
+### Position:
 - Ben Recht. [The Banal Evil of AI Safety](https://www.argmin.net/p/the-banal-evil-of-ai-safety). Aug 2025.
 - Armin Ronacher. [Clanker: A Word for the Machine](https://lucumr.pocoo.org/2026/5/26/clankers/). May 2026.
 
