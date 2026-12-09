@@ -19,6 +19,7 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
    - [What Is an Agent?](#what-is-an-agent)
    - [Agentic Engineering](#agentic-engineering)
    - [Agent Security](#agent-security)
+
 Appendix A. [AI "Safety"](#ai-safety)
 Appendix B. [LLM Smells / slops](#llm-smells-slops)
 
