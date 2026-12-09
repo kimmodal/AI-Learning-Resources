@@ -1,4 +1,4 @@
-# AI Learning Resources
+# AI Learning Resources v.0.1.8
 [한국어](README-ko.md) 
 
 Last Updated: Dec 10, 2026.
@@ -124,7 +124,7 @@ Appendix B. [AI "Safety"](#appendix-b-ai-safety)
 
 ## Appendix A. LLM Smells / Slops
 - Ahmad Shadeed. [The web is losing its personality](https://ishadeed.com/article/web-personality/). Nov 2026.
-  > Signs of one-shot AI design: Eyebrows, Gradient Text, Gradient Blobs, Blur animation effect on headlines, Secondary text with lots of NOs, Cut-off shadows, Awkward select menu arrow
+  > Signs of one-shot AI design: Eyebrows, Gradient text, Gradient blobs, Blur animation effect on headlines, Secondary text with lots of NOs, Cut-off shadows, Awkward select menu arrow
 - Sam Kriss. [Why Does A.I. Write Like … That?](https://www.nytimes.com/2025/12/03/magazine/chatbot-writing-style.html). *The New York Times*. Dec 2025.
   - *Wikipedia*. [Signs of AI Writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing).
   - Shiv Bosale. [Various LLM Smells](https://shvbsle.in/various-llm-smells/). May 2026.
