@@ -19,11 +19,11 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
    - [What Is an Agent?](#what-is-an-agent)
    - [Agentic Engineering](#agentic-engineering)
    - [Agent Security](#agent-security)
-7. [AI "Safety"](#ai-safety)
+Appendix A. [AI "Safety"](#appendix-a-ai-safety)
    - [My Position](#position)
    - [Overview](#overview)
    - ["Alignment"](#alignment)
-9. [AI Writing Smells](#ai-writing-smells--slops)
+Appendix B. [LLM Smells / slops](#appendix-b-llm-smells-slops)
 
 
 ## AI Engineering Overview
@@ -120,7 +120,7 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
   > a thorough introduction to containers, gVisor, microVMs, and WASM/isolates<br>
   > "containers are not a sufficient security boundary for hostile code. ... they still share the host kernel."
 
-## AI "Safety"
+## Appendix A. AI "Safety"
 ### Position:
 - Ben Recht. [The Banal Evil of AI Safety](https://www.argmin.net/p/the-banal-evil-of-ai-safety). Aug 2025.
 - Armin Ronacher. [Clanker: A Word for the Machine](https://lucumr.pocoo.org/2026/5/26/clankers/). May 2026.
@@ -146,7 +146,7 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
   > 3. Studies have weak or unclear theoretical motivation  
   > 4. Findings are often interpreted in exaggerated or unwarranted ways"
 
-## AI Writing Smells / Slops
+## Appendix B. LLM Smells / Slops
 - Sam Kriss. [Why Does A.I. Write Like … That?](https://www.nytimes.com/2025/12/03/magazine/chatbot-writing-style.html). *The New York Times*. Dec 2025.
   - *Wikipedia*. [Signs of AI Writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing).
   - Shiv Bosale. [Various LLM Smells](https://shvbsle.in/various-llm-smells/). May 2026.
