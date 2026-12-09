@@ -1,7 +1,7 @@
 # AI Learning Resources
 [한국어](README-ko.md) 
 
-Last Updated: Nov 30, 2026
+Last Updated: Dec 10, 2026.
 
 A curated list of AI learning resources I’ve found useful, roughly in the order I’d recommend reading them.
 
@@ -10,7 +10,7 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
 2. [Introduction to ML/LLM](#introduction-to-mlllm)
 3. [Architectures](#architectures)
    - [Transformers](#transformers)
-   - [More on LMs](#more-on-lms)
+   - [More](#more)
 4. [Training](#training)
    - [How to Train LMs](#how-to-train-lms)
    - [Post-training](#post-training)
@@ -20,8 +20,8 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
    - [Agentic Engineering](#agentic-engineering)
    - [Agent Security](#agent-security)
 
-Appendix A. [AI "Safety"](#ai-safety)<br>
-Appendix B. [LLM Smells / slops](#llm-smells-slops)
+Appendix A. [LLM Smells / slops](#appendix-a-llm-smells--slops)<br>
+Appendix B. [AI "Safety"](#appendix-b-ai-safety)
 
 
 ## AI Engineering Overview
@@ -39,7 +39,7 @@ Appendix B. [LLM Smells / slops](#llm-smells-slops)
 - Lucas Bayer. [Transformer Tutorial](lucasb.eyer.be/transformer). Sep 2022.
   > includes a tiny bit of math; assumes basic knowledge of probability and linear algebra. a bit more on transformers, including residual connections and layer norm
 
-### More on LMs
+### More
 - Jay Alammar & Maarten Grootendorst. Ch 9: Multimodal Large Language Models, *Hands-on Large Language Models*. O'Reilly. Sep 2024.
   - Maarten Grootendorst. [A Visual Guide to Mixture of Experts](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-mixture-of-experts). Oct 2024.
      - [A Visual Guide to Quantization](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-quantization). Jul 2024.
@@ -64,10 +64,13 @@ Appendix B. [LLM Smells / slops](#llm-smells-slops)
   - Kylo Lo, Akshita Bagia, & Nathan Lambert. [Language Modeling](https://natolambert.com/slides). NeurIPS Tutorials. Dec 2024.
 
 ### Post-training
-- Nathan Lambert. [Foundations of RLHF and Post-Training](https://rlhfbook.com/teach/course/lec1-chap1-3/#1), [*RLHF Book*](https://rlhfbook.com/course) (more like a Post-Training Book!). 2026.
+- Nathan Lambert. [Lecture 1. Foundations of RLHF and Post-Training](https://rlhfbook.com/teach/course/lec1-chap1-3/#1), [*RLHF Book*](https://rlhfbook.com/course) (more like a Post-Training Book!). 2026.
   - [Frontier Post-Training Recipe Survey](https://rlhfbook.com/teach/course/conversation-01). Jun 2026.
-  - [Pushing Frontiers in Open Language Model Post-Training](https://natolambert.com/slides/2026/cornell-post-training/talk#1). Nov 2026.
+  - [From Classical RL to Frontier LLMs](https://rlhfbook.com/teach/rl-systems-2026/#1). Dec 2026.
+  - and the rest of [*RLHF Book* (again, more like a Post-Training Book) course](https://rlhfbook.com/course).  
 - Kawin Ethayarajh. [Post-Training LLMs](https://kawine.github.io/assets/aiesi_post-training_public.pdf). AI and Economics Summer Institute. Aug 2026.
+- Ben Burtenshaw, Sergio Paniego, and Merve Noyan. [A curriculum for post-training agents](https://huggingface.co/blog/huggingface/train-agents). *Huggingface Blog*. Oct 2026.
+  - Anshuman Mishra. [Illustrated RLVR](https://heyyanshuman.com/posts/rlvr). May 2026. 
 
 ## Inference Optimization
 - Modular. [Inference Optimization](https://handbook.modular.com/inference-optimization/), *[LLM Inference Handbook](https://handbook.modular.com/)*.
@@ -85,6 +88,7 @@ Appendix B. [LLM Smells / slops](#llm-smells-slops)
 
 ### Agentic Engineering
 #### Mechanics of an Agent
+- Earendil. [What is a Harness?](https://earendil.com/posts/what-is-a-harness/). *Earendil Blog*. Aug 2026.
 - 강대명(charsyam). [Python으로 만들어보는 로컬 LLM 비서](https://github.com/charsyam/pycon2026-tutorial-ai-agents). PyCon Korea 2026. Aug 2026.
 - 자손킴(jasonkim). [Claude API의 Request Body 분석](https://hackers.pub/@jasonkim/2025/claude-api-request-body). Dec 2025.
   - [Claude Code의 거의 모든 것은 Tool Use입니다. MCP도 subagent도 skills 역시요](https://hackers.pub/@jasonkim/2025/agent-tool-use). Dec 2025.
@@ -92,9 +96,9 @@ Appendix B. [LLM Smells / slops](#llm-smells-slops)
   - [MCP도 Tool Use를 사용합니다](https://hackers.pub/@jasonkim/2025/mcp-is-tool-use). Dec 2025.
 
 #### How To
-- Earendil. [What is a Harness?](https://earendil.com/posts/what-is-a-harness/). *Earendil Blog*. Aug 2026.
-- Mario Zechner. [Prompts Are Code, .json/.md Files Are State](https://mariozechner.at/posts/2025-06-02-prompts-are-code/). Jun 2025.
-  - [What I learned building an opinionated and minimal coding agent](https://mariozechner.at/posts/2025-11-30-pi-coding-agent/). Nov 2025. 
+- Lauren Tan. [All Code is Slop (Except Mine)](https://ai.engineer/talks/O_zcc6Xl12g-all-code-is-slop-except-mine). AI Engineer Code Summit 2026. Nov 2026.
+- Mario Zechner. [What I learned building an opinionated and minimal coding agent](https://mariozechner.at/posts/2025-11-30-pi-coding-agent/). Nov 2025.
+  - [Prompts Are Code, .json/.md Files Are State](https://mariozechner.at/posts/2025-06-02-prompts-are-code/). Jun 2025.
 - Nader Dabit. [You Could've Invented OpenClaw](https://gist.github.com/dabit3/bc60d3bea0b02927995cd9bf53c3db32). Feb 2026.
 - Ashka Stephen. [How to build agents with filesystems and bash](https://vercel.com/blog/how-to-build-agents-with-filesystems-and-bash). *Vercel Blog*. Jan 2026.
 
@@ -118,7 +122,18 @@ Appendix B. [LLM Smells / slops](#llm-smells-slops)
   > a thorough introduction to containers, gVisor, microVMs, and WASM/isolates<br>
   > "containers are not a sufficient security boundary for hostile code. ... they still share the host kernel."
 
-## Appendix A. AI "Safety"
+## Appendix A. LLM Smells / Slops
+- Ahmad Shadeed. [The web is losing its personality](https://ishadeed.com/article/web-personality/). Nov 2026.
+  > Signs of one-shot AI design: Eyebrows, Gradient Text, Gradient Blobs, Blur animation effect on headlines, Secondary text with lots of NOs, Cut-off shadows, Awkward select menu arrow
+- Sam Kriss. [Why Does A.I. Write Like … That?](https://www.nytimes.com/2025/12/03/magazine/chatbot-writing-style.html). *The New York Times*. Dec 2025.
+  - *Wikipedia*. [Signs of AI Writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing).
+  - Shiv Bosale. [Various LLM Smells](https://shvbsle.in/various-llm-smells/). May 2026.
+  - Sarah Perez. [OpenAI Says It’s Fixed ChatGPT’s Em dash Problem](https://techcrunch.com/2025/11/14/openai-says-its-fixed-chatgpts-em-dash-problem/). *TechCrunch*. Nov 2025.
+  - Shaina Mishkin. [It's Not Just a Trend, It's a Phenomenon](images/itsnot.webp). From [AI Is Changing How Companies Talk to Shareholders. Here Is the Red Flag for Readers](https://www.barrons.com/articles/ai-corporate-communications-shareholders-red-flag-63211618). *Barron's*. Apr 2026.
+- Nathan Lambert. [Why AI Writing is Mid](https://www.interconnects.ai/p/why-ai-writing-is-mid). Nov 2025.
+- Lina Abushouk. [How to Read Postcolonial Writing](https://africasacountry.com/2026/05/how-to-read-postcolonial-writing). *Africa Is a Country*. May 2026.
+
+## Appendix B. AI "Safety"
 ### Position:
 - Ben Recht. [The Banal Evil of AI Safety](https://www.argmin.net/p/the-banal-evil-of-ai-safety). Aug 2025.
 - Armin Ronacher. [Clanker: A Word for the Machine](https://lucumr.pocoo.org/2026/5/26/clankers/). May 2026.
@@ -144,11 +159,4 @@ Appendix B. [LLM Smells / slops](#llm-smells-slops)
   > 3. Studies have weak or unclear theoretical motivation  
   > 4. Findings are often interpreted in exaggerated or unwarranted ways"
 
-## Appendix B. LLM Smells / Slops
-- Sam Kriss. [Why Does A.I. Write Like … That?](https://www.nytimes.com/2025/12/03/magazine/chatbot-writing-style.html). *The New York Times*. Dec 2025.
-  - *Wikipedia*. [Signs of AI Writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing).
-  - Shiv Bosale. [Various LLM Smells](https://shvbsle.in/various-llm-smells/). May 2026.
-  - Sarah Perez. [OpenAI Says It’s Fixed ChatGPT’s Em dash Problem](https://techcrunch.com/2025/11/14/openai-says-its-fixed-chatgpts-em-dash-problem/). *TechCrunch*. Nov 2025.
-  - Shaina Mishkin. [It's Not Just a Trend, It's a Phenomenon](images/itsnot.webp). From [AI Is Changing How Companies Talk to Shareholders. Here Is the Red Flag for Readers](https://www.barrons.com/articles/ai-corporate-communications-shareholders-red-flag-63211618). *Barron's*. Apr 2026.
-- Nathan Lambert. [Why AI Writing is Mid](https://www.interconnects.ai/p/why-ai-writing-is-mid). Nov 2025.
-- Lina Abushouk. [How to Read Postcolonial Writing](https://africasacountry.com/2026/05/how-to-read-postcolonial-writing). *Africa Is a Country*. May 2026.
+
