@@ -22,12 +22,12 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
 
 **Appendices**
 
-A. [AI "Safety"](#ai-safety)
-   - [My Position](#position)
-   - [Overview](#overview)
-   - ["Alignment"](#alignment)
+  A. [AI "Safety"](#ai-safety)
+     - [My Position](#position)
+     - [Overview](#overview)
+     - ["Alignment"](#alignment)
 
-B. [LLM Smells / slops](#llm-smells-slops)
+  B. [LLM Smells / slops](#llm-smells-slops)
 
 
 ## AI Engineering Overview
