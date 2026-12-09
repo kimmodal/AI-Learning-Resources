@@ -21,10 +21,10 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
    - [Agent Security](#agent-security)
 
 **Appendices**
-A. [AI "Safety"](#ai-safety)
+A. [AI "Safety"](#ai-safety)<br>
    - [My Position](#position)
    - [Overview](#overview)
-   - ["Alignment"](#alignment)
+   - ["Alignment"](#alignment)<br>
 B. [LLM Smells / slops](#llm-smells-slops)
 
 
