@@ -67,7 +67,7 @@ Appendix B. [AI "Safety"](#appendix-b-ai-safety)
 - Nathan Lambert. [Lecture 1. Foundations of RLHF and Post-Training](https://rlhfbook.com/teach/course/lec1-chap1-3/#1), [*RLHF Book*](https://rlhfbook.com/course) (more like a Post-Training Book!). 2026.
   - [Frontier Post-Training Recipe Survey](https://rlhfbook.com/teach/course/conversation-01). Jun 2026.
   - [From Classical RL to Frontier LLMs](https://rlhfbook.com/teach/rl-systems-2026/#1). Dec 2026.
-  - and the rest of [*RLHF Book* (again, more like a Post-Training Book) course](https://rlhfbook.com/course).  
+    - and the rest of [*RLHF Book* (again, more like a Post-Training Book) course](https://rlhfbook.com/course).  
 - Kawin Ethayarajh. [Post-Training LLMs](https://kawine.github.io/assets/aiesi_post-training_public.pdf). AI and Economics Summer Institute. Aug 2026.
 - Ben Burtenshaw, Sergio Paniego, and Merve Noyan. [A curriculum for post-training agents](https://huggingface.co/blog/huggingface/train-agents). *Huggingface Blog*. Oct 2026.
   - Anshuman Mishra. [Illustrated RLVR](https://heyyanshuman.com/posts/rlvr). May 2026. 
