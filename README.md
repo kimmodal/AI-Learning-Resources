@@ -20,11 +20,11 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
    - [Agentic Engineering](#agentic-engineering)
    - [Agent Security](#agent-security)
 #### Appendices
-A. [AI "Safety"](#appendix-a-ai-safety)
+1. [AI "Safety"](#appendix-a-ai-safety)
    - [My Position](#position)
    - [Overview](#overview)
    - ["Alignment"](#alignment)<br>
-B. [LLM Smells / slops](#appendix-b-llm-smells-slops)
+2. [LLM Smells / slops](#appendix-b-llm-smells-slops)
 
 
 ## AI Engineering Overview
