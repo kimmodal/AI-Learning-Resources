@@ -14,7 +14,7 @@ A curated list of AI learning resources I’ve found useful, roughly in the orde
 4. [Training](#training)
    - [How to Train LMs](#how-to-train-lms)
    - [Post-training](#post-training)
-5. [Inference Optimization](#inference-optimization)
+5. [Systems](#systems)
 6. [Agents](#agents)
    - [What Is an Agent?](#what-is-an-agent)
    - [Agentic Engineering](#agentic-engineering)
@@ -72,7 +72,7 @@ Appendix B. [AI "Safety"](#appendix-b-ai-safety)
 - Ben Burtenshaw, Sergio Paniego, and Merve Noyan. [A curriculum for post-training agents](https://huggingface.co/blog/huggingface/train-agents). *Huggingface Blog*. Oct 2026.
   - Anshuman Mishra. [Illustrated RLVR](https://heyyanshuman.com/posts/rlvr). May 2026. 
 
-## Inference Optimization
+## Systems
 - Modular. [Inference Optimization](https://handbook.modular.com/inference-optimization/), *[LLM Inference Handbook](https://handbook.modular.com/)*.
 
 ## Agents
