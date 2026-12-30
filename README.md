@@ -129,7 +129,7 @@ Appendix B. [AI "Safety"](#appendix-b-ai-safety)
 
 ## Appendix A. LLM Smells / Slops
 ### What is Slop? 
-- Neurotica, @schwarzgerat.bsky.social. Mar 2026.
+- [Neurotica, @schwarzgerat.bsky.social](https://bsky.app/profile/schwarzgerat.bsky.social/post/3mhqu5dogos2v). Mar 2026.
   > "slop is something that takes more human effort to consume than it took to produce. When my coworker sends me raw Gemini output he’s not expressing his freedom to create, he’s disrespecting the value of my time"
 - Ahmad Shadeed. [The web is losing its personality](https://ishadeed.com/article/web-personality/). Nov 2026.
   > "Signs of one-shot AI design: Eyebrows, Gradient text, Gradient blobs, Blur animation effect on headlines, Secondary text with lots of NOs, Cut-off shadows, Awkward select menu arrow"
@@ -154,19 +154,10 @@ Appendix B. [AI "Safety"](#appendix-b-ai-safety)
 ## Appendix B. AI "Safety"
 ### My Position
 - Ben Recht. [The Banal Evil of AI Safety](https://www.argmin.net/p/the-banal-evil-of-ai-safety). Aug 2025.
-- [Superintelligence: The Idea That Eats Smart People)(https://idlewords.com/talks/superintelligence.htm). Oct 2016.
+- Maciej Ceglowski. [Superintelligence: The Idea That Eats Smart People](https://idlewords.com/talks/superintelligence.htm). Oct 2016.
   > some of the 'inner (technical) arguments' are dated, but perfectly astute analysis still rings true after a decade. 
 - Armin Ronacher. [Clanker: A Word for the Machine](https://lucumr.pocoo.org/2026/5/26/clankers/). May 2026.
   > caution: the word 'clanker' has racist connotation which I think Ronacher did not know the extent of (see: [The AI Slur ‘Clanker’ Has Become a Cover for Racist TikTok Skits](https://www.wired.com/story/the-ai-slur-clanker-has-become-a-cover-for-racist-tiktok-skits/) from *The Wired* and [Robot Slur Discourse](https://segyges.github.io/posts/robot-slur-discourse/))
-
-### Overview
-- Alex Stamos. [AI Safety Part 1](https://cs152.stanford.edu/slides/L03_ai_safety_1.pdf), *CS152: Trust and Safety*. Stanford. Spring 2026.
-  > a good overview of the field, covering everything from the differences between AI safety, alignment, security, risk, and fairness to how companies actually build ai products. i should add that i disagree with the arguments being made against open models.
-- Peter Slattery et al. [Taxonomy of AI Risks](DomainTaxonomyofAIRisks.md) from [The AI risk repository: A meta-review, database, and taxonomy of risks from artificial intelligence](https://airisk.mit.edu/risks). Mar 2026.
-  > a good framework/taxonomy. i should add that i disagree with the decision to include "ai welfare and rights" 
-- Yoshua Bengio et al. *[International AI Safety Report 2026](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026)*. Feb 2026.
-
-### "Alignment"
 - Séb Krier. [Scary Model Cards and the Discourse Shifting](https://x.com/sebkrier/status/2020561261751062664). Feb 2026.
   > "many public readings of some evaluations implicitly treat chat outputs as direct evidence of properties inherent to models, while LLM behavior is often strongly role- and context-conditioned. As a result commentators sometimes miss what the model is actually doing (simulating a role given textual context), design tests that are highly stylized (because they don't bother to make the scenarios psychologically plausible to the model), and interpret the results through a framework (goal-directed rational agency) that doesn't match the underlying mechanism (text prediction via theory-of-mind-like inference). <br>
   > 1. The model is completing a text, not answering a question 
@@ -179,5 +170,12 @@ Appendix B. [AI "Safety"](#appendix-b-ai-safety)
   > 2. Studies often lack hypotheses and control conditions  
   > 3. Studies have weak or unclear theoretical motivation  
   > 4. Findings are often interpreted in exaggerated or unwarranted ways"
+
+### Overview
+- Alex Stamos. [AI Safety Part 1](https://cs152.stanford.edu/slides/L03_ai_safety_1.pdf), *CS152: Trust and Safety*. Stanford. Spring 2026.
+  > a good overview of the field, covering everything from the differences between AI safety, alignment, security, risk, and fairness to how companies actually build ai products. i should add that i disagree with the arguments being made against open models.
+- Peter Slattery et al. [Taxonomy of AI Risks](DomainTaxonomyofAIRisks.md) from [The AI risk repository: A meta-review, database, and taxonomy of risks from artificial intelligence](https://airisk.mit.edu/risks). Mar 2026.
+  > a good framework/taxonomy. i should add that i disagree with the decision to include "ai welfare and rights" 
+- Yoshua Bengio et al. *[International AI Safety Report 2026](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026)*. Feb 2026.
 
 
