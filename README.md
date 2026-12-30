@@ -1,7 +1,7 @@
 # AI Learning Resources v.0.1.8
 [한국어](README-ko.md) 
 
-Last Updated: Dec 10, 2026.
+Last Updated: Dec 30, 2026.
 
 A curated list of AI learning resources I’ve found useful, roughly in the order I’d recommend reading them.
 
@@ -26,11 +26,11 @@ Appendix B. [AI "Safety"](#appendix-b-ai-safety)
 
 ## AI Engineering Overview
 - Chip Huyen. *AI Engineering*. O'Reilly. Dec 2024.
-  > a very good overview of the full AI engineering stack. if you read only one thing from this list, at least read this one. it covers the basics of llm systems, evaluation, data, rag, finetuning, inference optimization, prompt engineering, and more. was published in the late 2024 - early 2025, so you need to catch up on more recent topics like [agentic engineering](#agentic-engineering).
+  > a very good overview of the full AI engineering stack. if you read only one thing from this list, at least read this one. it covers the basics of llm systems, evaluation, data, rag, finetuning, inference optimization, prompt engineering, and more. was published in the late 2024 - early 2025, so you need to catch up on more recent topics like reasoning models (see Architectures/[More](#more) and [Agentic Engineering](#agentic-engineering) section).
 
 ## Introduction to ML/LLM
 - Zico Kolter. *[10-202: Introduction to Modern AI](https://modernaicourse.org)*. CMU. Spring 2026.
-  > the best introductory ml & llm course with the least amount of prerequisites (you don’t even need to have mastered linear algebra and probability with random variables). from matrix multiplication and supervised learning to rlvr in a semester! highly recommended. 
+  > the best introductory ml & llm course with the least amount of prerequisites (you don’t even need to have mastered linear algebra and probability with random variables). from matrix multiplication and supervised learning to rlvr in a semester! highly recommended. recordings of the enitre lectures and homeworks are provided, so you can self-study. 
 
 ## Architectures
 ### Transformers
@@ -41,14 +41,16 @@ Appendix B. [AI "Safety"](#appendix-b-ai-safety)
 
 ### More
 - Jay Alammar & Maarten Grootendorst. Ch 9: Multimodal Large Language Models, *Hands-on Large Language Models*. O'Reilly. Sep 2024.
-  - Maarten Grootendorst. [A Visual Guide to Mixture of Experts](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-mixture-of-experts). Oct 2024.
+  - Maarten Grootendorst. [A Visual Guide to Reasoning LLMs](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-reasoning-llms). Feb 2025.
      - [A Visual Guide to Quantization](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-quantization). Jul 2024.
        - Sam Rose. [Quantization from the Ground Up](https://ngrok.com/blog/quantization). *ngrok blog*. Mar 2026.
          > read this before the article above
+     - [A Visual Guide to Mixture of Experts](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-mixture-of-experts). Oct 2024.
+
      - [A Visual Guide to Gemma 4](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-gemma-4). Apr 2026.
        > a good snapshot of early-2026 model architecture: multimodality, MoE, GQA, speculative decoding, MTP, etc.
      - [A Visual Guide to DiffusionGemma](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-diffusiongemma). Jun 2026.
-       > also a good intro to diffusion
+       > also a good intro to diffusion.
      - [A Visual Guide to Mamba and State Space Models](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-mamba-and-state). Feb 2024.
 - Armin Ronacher. [What is Reasoning](https://lucumr.pocoo.org/2026/8/19/what-is-reasoning/). Aug 2026.
 - Sebastian Raschka. [LLM Architecture Gallery Changelog](https://sebastianraschka.com/llm-architecture-gallery/changelog/). 
@@ -87,20 +89,23 @@ Appendix B. [AI "Safety"](#appendix-b-ai-safety)
   >> … Where \[other frontier models] fell short was at the point of stitching the pieces together. A model would identify an interesting bug, write a thoughtful description of why it mattered, and then stop, leaving the actual chain unfinished and the question of exploitability open. What changed with Mythos Preview is that a model can now take those low-severity bugs (which would traditionally sit invisible in a backlog) and chain them into a single, more severe exploit." 
 
 ### Agentic Engineering
-#### Mechanics of an Agent
-- Earendil. [What is a Harness?](https://earendil.com/posts/what-is-a-harness/). *Earendil Blog*. Aug 2026.
+#### Mechanics of an Agent & Harness
 - 강대명(charsyam). [Python으로 만들어보는 로컬 LLM 비서](https://github.com/charsyam/pycon2026-tutorial-ai-agents). PyCon Korea 2026. Aug 2026.
 - 자손킴(jasonkim). [Claude API의 Request Body 분석](https://hackers.pub/@jasonkim/2025/claude-api-request-body). Dec 2025.
   - [Claude Code의 거의 모든 것은 Tool Use입니다. MCP도 subagent도 skills 역시요](https://hackers.pub/@jasonkim/2025/agent-tool-use). Dec 2025.
   - [Subagent는 Tool Use입니다](https://hackers.pub/@jasonkim/2025/subagent-is-tool-use). Dec 2025.
   - [MCP도 Tool Use를 사용합니다](https://hackers.pub/@jasonkim/2025/mcp-is-tool-use). Dec 2025.
+- Nader Dabit. [You Could've Invented OpenClaw](https://gist.github.com/dabit3/bc60d3bea0b02927995cd9bf53c3db32). Feb 2026.
+- Ashka Stephen. [How to build agents with filesystems and bash](https://vercel.com/blog/how-to-build-agents-with-filesystems-and-bash). *Vercel Blog*. Jan 2026.
+- Earendil. [What is a Harness?](https://earendil.com/posts/what-is-a-harness/). *Earendil Posts*. Aug 2026.
+  - ["You Said No MCP!"](https://earendil.com/posts/you-said-no-mcp/). *Eearendil Posts*. Sep 2026.
+- Armin Ronacher. [Better Models: Worse Tools](https://lucumr.pocoo.org/2026/7/4/better-models-worse-tools/). Jul 2026.
 
 #### How To
 - Lauren Tan. [All Code is Slop (Except Mine)](https://ai.engineer/talks/O_zcc6Xl12g-all-code-is-slop-except-mine). AI Engineer Code Summit 2026. Nov 2026.
 - Mario Zechner. [What I learned building an opinionated and minimal coding agent](https://mariozechner.at/posts/2025-11-30-pi-coding-agent/). Nov 2025.
-  - [Prompts Are Code, .json/.md Files Are State](https://mariozechner.at/posts/2025-06-02-prompts-are-code/). Jun 2025.
-- Nader Dabit. [You Could've Invented OpenClaw](https://gist.github.com/dabit3/bc60d3bea0b02927995cd9bf53c3db32). Feb 2026.
-- Ashka Stephen. [How to build agents with filesystems and bash](https://vercel.com/blog/how-to-build-agents-with-filesystems-and-bash). *Vercel Blog*. Jan 2026.
+  - [Prompts are code, .json/.md files are state](https://mariozechner.at/posts/2025-06-02-prompts-are-code/). Jun 2025.
+  - [Thoughts on slowing the fuck down](https://mariozechner.at/posts/2026-03-25-thoughts-on-slowing-the-fuck-down/). Mar 2026.
 
 ### Agent Security
 - Simon Willison. [The Lethal Trifecta for AI Agents: Private data, Untrusted Content, and External Communication](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/). Jun 2025.
@@ -123,20 +128,36 @@ Appendix B. [AI "Safety"](#appendix-b-ai-safety)
   > "containers are not a sufficient security boundary for hostile code. ... they still share the host kernel."
 
 ## Appendix A. LLM Smells / Slops
+### What is Slop? 
+- Neurotica, @schwarzgerat.bsky.social. Mar 2026.
+  > "slop is something that takes more human effort to consume than it took to produce. When my coworker sends me raw Gemini output he’s not expressing his freedom to create, he’s disrespecting the value of my time"
 - Ahmad Shadeed. [The web is losing its personality](https://ishadeed.com/article/web-personality/). Nov 2026.
-  > Signs of one-shot AI design: Eyebrows, Gradient text, Gradient blobs, Blur animation effect on headlines, Secondary text with lots of NOs, Cut-off shadows, Awkward select menu arrow
-- Sam Kriss. [Why Does A.I. Write Like … That?](https://www.nytimes.com/2025/12/03/magazine/chatbot-writing-style.html). *The New York Times*. Dec 2025.
+  > "Signs of one-shot AI design: Eyebrows, Gradient text, Gradient blobs, Blur animation effect on headlines, Secondary text with lots of NOs, Cut-off shadows, Awkward select menu arrow"
+- *The Economist*. [How to Spot AI Writing](https://www.economist.com/culture/2026/07/30/how-to-spot-ai-writing). Jul 2026.
+  > "Bots’ sentences tend to be long; paragraphs are rarely interrupted with short, punchy statements. How dull. When llms want to make their sentences more lively, they often reach for a rhetorical device. Their favourites include: “not X but Y”, “not only but also” and the “rule of three”. (Grouping ideas in threes makes them more engaging, as we did just then.) … So if you want to spot ai writing, look for bland, pretentious prose lavished with Latinate words—at least for now." 
+  - Sam Kriss. [Why Does A.I. Write Like … That?](https://www.nytimes.com/2025/12/03/magazine/chatbot-writing-style.html). *The New York Times*. Dec 2025.
   - *Wikipedia*. [Signs of AI Writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing).
-  - Shiv Bosale. [Various LLM Smells](https://shvbsle.in/various-llm-smells/). May 2026.
+- Shiv Bosale. [Various LLM Smells](https://shvbsle.in/various-llm-smells/). May 2026.
   - Sarah Perez. [OpenAI Says It’s Fixed ChatGPT’s Em dash Problem](https://techcrunch.com/2025/11/14/openai-says-its-fixed-chatgpts-em-dash-problem/). *TechCrunch*. Nov 2025.
   - Shaina Mishkin. [It's Not Just a Trend, It's a Phenomenon](images/itsnot.webp). From [AI Is Changing How Companies Talk to Shareholders. Here Is the Red Flag for Readers](https://www.barrons.com/articles/ai-corporate-communications-shareholders-red-flag-63211618). *Barron's*. Apr 2026.
+
+### Why so ugly?
 - Nathan Lambert. [Why AI Writing is Mid](https://www.interconnects.ai/p/why-ai-writing-is-mid). Nov 2025.
-- Lina Abushouk. [How to Read Postcolonial Writing](https://africasacountry.com/2026/05/how-to-read-postcolonial-writing). *Africa Is a Country*. May 2026.
+
+### Why should I care? 
+- Niklaus Gruhn. [Don’t be a meat proxy](https://gruhn.me/blog/2026-08-03/). Aug 2026.
+  - Tom Bedor. [If You are Asking for Human Attention, Demonstrate Human Effort](https://tombedor.dev/human-attention-and-human-effort/). June 2026.
+- [No AI Slop: A Manifesto](https://www.slopmanifesto.com). Nov 2026.
+   - [No Stop Grenade: Stop Pasting AI Walls of Text](https://noslopgrenade.com). May 2026.
+- Sophie Alpert. [Why Clay has an AI writing policy](https://www.clay.com/blog/ai-writing-policy). *Clay Blog*. Aug 2026.
 
 ## Appendix B. AI "Safety"
-### Position:
+### My Position
 - Ben Recht. [The Banal Evil of AI Safety](https://www.argmin.net/p/the-banal-evil-of-ai-safety). Aug 2025.
+- [Superintelligence: The Idea That Eats Smart People)(https://idlewords.com/talks/superintelligence.htm). Oct 2016.
+  > some of the 'inner (technical) arguments' are dated, but perfectly astute analysis still rings true after a decade. 
 - Armin Ronacher. [Clanker: A Word for the Machine](https://lucumr.pocoo.org/2026/5/26/clankers/). May 2026.
+  > caution: the word 'clanker' has racist connotation which I think Ronacher did not know the extent of (see: [The AI Slur ‘Clanker’ Has Become a Cover for Racist TikTok Skits](https://www.wired.com/story/the-ai-slur-clanker-has-become-a-cover-for-racist-tiktok-skits/) from *The Wired* and [Robot Slur Discourse](https://segyges.github.io/posts/robot-slur-discourse/))
 
 ### Overview
 - Alex Stamos. [AI Safety Part 1](https://cs152.stanford.edu/slides/L03_ai_safety_1.pdf), *CS152: Trust and Safety*. Stanford. Spring 2026.
